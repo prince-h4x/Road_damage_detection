@@ -1,0 +1,27 @@
+cat > .gitignore <<'EOF'
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# macOS
+.DS_Store
+
+# Training data and generated runs
+training/
+runs/
+
+# Generated outputs and history
+outputs/
+
+# Model weights
+*.pt
+*.onnx
+
+# Secrets
+.env
+.env.*
+!.env.example
+EOF
